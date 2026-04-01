@@ -1,0 +1,4 @@
+psutil
+anthropic
+flask
+requests
